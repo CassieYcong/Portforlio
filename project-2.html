@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 2 - Current Workflow & Proposed IT Solution</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Toggle Navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      <div class="nav-links">
+        <a href="index.html#featured-containers">Back</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <section id="project-detail">
+    <div class="detail-content">
+      <div class="detail-media">
+        <img src="figma.png" alt="Workflow vs IT Solution">
+      </div>
+      <div class="detail-text">
+        <h2>Current workflow and Proposed I.T solution</h2>
+        <p>The diagram shows the comparison between the business current manual workflow and a proposed IT solution. The current process relies on handwritten sales and manual stock checking, which is slow and prone to errors. The proposed system automates sales recording, inventory updates, and reporting, making operations faster, more accurate, and more efficient.</p>
+        <div class="detail-links">
+          <h3>Links</h3>
+          <div class="link-list">
+            <a class="btn" href="https://www.figma.com/design/XW3spNdh1ZsGWI3DSw6zhK/Untitled?node-id=0-1&p=f&t=DU5vuMw8SmgkdhXS-0" target="_blank">Figma Link</a>
+          </div>
+        </div>
+        <div class="detail-actions">
+          <a class="btn" href="index.html#featured-containers">Back</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    const nav = document.querySelector('nav');
+    const toggle = document.querySelector('.nav-toggle');
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  </script>
+</body>
+</html>

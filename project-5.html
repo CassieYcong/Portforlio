@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 5 - Workflow Analysis Presentation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Toggle Navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      <div class="nav-links">
+        <a href="index.html#featured-containers">Back</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <section id="project-detail">
+    <div class="detail-content">
+      <div class="detail-media">
+        <img src="figma.png" alt="Workflow Analysis Presentation">
+      </div>
+      <div class="detail-text">
+        <h2>Business workflow analysis presentation</h2>
+        <p>The Figma presentation analyzes the business workflow of RRG Lemonade Station, clearly outlining how daily operations are managed from customer orders to inventory updates. It visually compares the current manual process with the proposed digital solution to highlight inefficiencies and opportunities for improvement. The clean, organized design makes the workflow easy to understand and supports better decision-making for system upgrades.</p>
+        <div class="detail-links">
+          <h3>Links</h3>
+          <div class="link-list">
+            <a class="btn" href="https://www.figma.com/deck/1giXy5OfXxYwgb2VWrGSXI/Untitled?node-id=7-85&t=78ZgqztOuT3D4am2-1" target="_blank">Figma Link</a>
+          </div>
+        </div>
+        <div class="detail-actions">
+          <a class="btn" href="index.html#featured-containers">Back</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    const nav = document.querySelector('nav');
+    const toggle = document.querySelector('.nav-toggle');
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  </script>
+</body>
+</html>

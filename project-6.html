@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 6 - Data Breach Survival Guide</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Toggle Navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      <div class="nav-links">
+        <a href="index.html#featured-containers">Back</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <section id="project-detail">
+    <div class="detail-content">
+      <div class="detail-media">
+        <img src="breac.jpeg" alt="Data Breach Survival Guide">
+      </div>
+      <div class="detail-text">
+        <h2>The Filipino’s Guide to Data Breach Survival</h2>
+        <p>The Filipino’s Guide to Data Breach Survival” is a presentation that explains how individuals can recognize, respond to, and prevent data breaches in everyday life. It highlights common risks Filipinos face online and provides practical steps for protecting personal information. The guide uses clear visuals and simple language to help audiences stay safe in the digital world.</p>
+        <div class="detail-links">
+          <h3>Links</h3>
+          <div class="link-list">
+            <a class="btn" href="https://dalandaan.github.io/Jgoy-5/?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExMGI1Sjh3S1Jyd1NnRHJ4ZHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4AgxQTQXa6teYEUPDUHhLfMJH19sEsqlYRvgIpmSvZZaoH7QYAhKQ0UHV_LQ_aem_9Ogo12-2jJzDjCalvIOUJQ" target="_blank">Website Link</a>
+          </div>
+        </div>
+        <div class="detail-actions">
+          <a class="btn" href="index.html#featured-containers">Back</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    const nav = document.querySelector('nav');
+    const toggle = document.querySelector('.nav-toggle');
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  </script>
+</body>
+</html>

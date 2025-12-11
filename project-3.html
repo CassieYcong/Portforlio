@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 3 - Business Website Design</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Toggle Navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      <div class="nav-links">
+        <a href="index.html#featured-containers">Back</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <section id="project-detail">
+    <div class="detail-content">
+      <div class="detail-media">
+        <img src="figma.png" alt="Business Website Design">
+      </div>
+      <div class="detail-text">
+        <h2>Figma design of the business website</h2>
+        <p>The Figma design showcases a bright, refreshing website layout that uses Mr. Lemon’s signature yellow and green color scheme for a clean, cheerful feel. It features modern sections for the menu, store locations, and brand story, all styled with rounded elements and lemon-inspired icons. The overall design creates a friendly, vibrant interface that matches the brand’s fresh lemonade identity.</p>
+        <div class="detail-links">
+          <h3>Links</h3>
+          <div class="link-list">
+            <a class="btn" href="https://www.figma.com/design/q2zKCyVT6Gr79J0z2CoWCW/Untitled?node-id=0-1&p=f&t=8FYX1Kblr8BvFBvU-0" target="_blank">Figma Link</a>
+          </div>
+        </div>
+        <div class="detail-actions">
+          <a class="btn" href="index.html#featured-containers">Back</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    const nav = document.querySelector('nav');
+    const toggle = document.querySelector('.nav-toggle');
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  </script>
+</body>
+</html>

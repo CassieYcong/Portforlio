@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 4 - Figma Presentation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Toggle Navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      <div class="nav-links">
+        <a href="index.html#featured-containers">Back</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <section id="project-detail">
+    <div class="detail-content">
+      <div class="detail-media">
+        <img src="figma.png" alt="Figma Presentation">
+      </div>
+      <div class="detail-text">
+        <h2>Figma Presentation</h2>
+        <p>The Figma presentation showcases the evolution of calculators from traditional gear-based machines to modern digital apps. It visually highlights how design, functionality, and accessibility have improved over time. The slides use clean layouts and engaging graphics to clearly illustrate this technological transformation.</p>
+        <div class="detail-links">
+          <h3>Links</h3>
+          <div class="link-list">
+            <a class="btn" href="https://www.figma.com/deck/jQtCRUxw6i0Yodue7inIKr/group-1?node-id=1-53&t=Rh8SDYmDuK8OiGV1-1&fbclid=IwY2xjawOf0rZleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR6lGTQsC_EoRi6PqH68Bt4XaNpBOBRUuagetufOyAElROL9B4O8XBlgQUkTBA_aem_kXne82SHCPDVrTy84oMpLA" target="_blank">Figma Link</a>
+          </div>
+        </div>
+        <div class="detail-actions">
+          <a class="btn" href="index.html#featured-containers">Back</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    const nav = document.querySelector('nav');
+    const toggle = document.querySelector('.nav-toggle');
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  </script>
+</body>
+</html>
